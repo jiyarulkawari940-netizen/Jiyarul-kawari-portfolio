@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiyarul Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/4f74d59eae.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="TextLogo.png" class="logo">
+              <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+              </ul>
+              <i class="fa-solid fa-ellipsis-vertical" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>App/Web Developer</p>
+                <h1>Hi, i'm <span> Jiyarul Kawari</span></h1>
+                <!-- Welcome to my website and hope you'll learn <br> something and
+                get some new information. -->
+
+            </div>
+        </div>
+    </div>
+    <!-- -------------------------------------about---------------------------------- -->
+    <div id="About">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="j6.jpg" >
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title"> About Me</h1>
+                    <p>I am a hardworking and detail-oriented person with a background
+                        in Computer Science. I have experience in data entry and office
+                        documentation and building Android/IOS apps, UI/UX designing interface as well.
+                        I am eager to build my career in the IT and data
+                        management field, and I always try to learn and improve myself
+                        with every opportunity.</p>
+
+
+                          <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                            <p class="tab-links"onclick="opentab('Experience')">Experience</p>
+                            <p class="tab-links"onclick="opentab('Education')">Education</p>
+                          </div>
+                          <div class="tab-contents active-tab" id="Skills">
+                            <ul>
+                                <li><Span>UI/UX</Span><br>Designing Web/App interfaces</li>
+                                <li><Span>Web Developer</Span><br>Web app development</li>
+                                <li><Span>App Developer</Span><br>Building Android/IOS Apps</li>
+                                <li><Span>Data Entry</Span><br>Inputting data into a Database</li>
+                            </ul>
+                          </div>
+                          <div class="tab-contents" id="Experience">
+                            <ul>
+                                <li><Span>Data Entry</Span><br>Swampurna Visa Solution Kathmandu (Training Period)</li>
+                                
+                            </ul>
+                          </div>
+                          <div class="tab-contents" id="Education">
+                            <ul>
+                                <li><Span>2012-2022</Span><br>Schooling (Shree Ram Secondary School JanakpurDham)</li>
+                                <li><Span>2022-2024</Span><br>Intermediate in Computer Science (Model Secondary School JanakpurDham)</li>
+                                <li><Span>Data Science and Machine Learning</Span><br>GreatLearning from Online Course</li>
+                            </ul>
+                          </div>
+                          
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------------------------Service----------------------------------------- -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h2>Web Design</h2>
+                    <p>It focuses on layout, color, typography, and overall aesthetics to ensure that visitors have a smooth and engaging experience on the site.</p>
+                         <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>UI (User Interface) and UX (User Experience) design work together to make digital products both beautiful and easy to use.</p>
+                         <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App design</h2>
+                    <p>App design involves planning and creating the visual and interactive parts of mobile or web applications.</p>
+                         <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -------------------------portfolio-------------------------------------- -->
+     <div id="portfolio">
+        <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="Trekking2.jpeg" >
+                <div class="layer">
+                    <h3>Adventure and Travelling</h3>
+                    <p>I find inspiration in every adventure <br>from hiking in the mountains to discovering hidden paths that fuel my creativity..</p>
+                    <a href="Adventure"><i class="fa-solid fa-person-hiking"></i></a>
+                    <a href="Travel"><i class="fa-solid fa-plane"></i></a>
+                    <a href="World"><i class="fa-solid fa-earth-europe"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="code2.jpeg" >
+                <div class="layer">
+                    <h3>Code</h3>
+                    <p>Building Android/iOS apps <br>UI/UX intereface designer</p>
+                    <a href="UI/UX design"><i class="fa-solid fa-code"></i></a>
+                    <a href="iOS apps"><i class="fa-brands fa-apple"></i></a>
+                    <a href="Android apps"><i class="fa-brands fa-android"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="Think.jpeg" >
+                <div class="layer">
+                    <h3>Creativity</h3>
+                    <p>Creativity is the art of turning imagination into reality.</p>
+                    <a href="#"><i class="fa-regular fa-lightbulb"></i></a>
+                </div>
+               </div>
+          </div>
+          <a href="work.html" class="btn">See More</a>
+       </div> 
+     </div>
+     <!-- ------------------------------Contact--------------------------------- -->
+      <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> jiyarulkawari940@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +977 9842645695</p>
+                    <div class="social-icons">
+                        <a href=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.youtube.com/@ZiyaulKawariVlogs"><i class="fa-brands fa-youtube"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <a href="CV of Jiyarul Kawari.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © Jiyarul.Kawari</p>
+        </div>
+      </div>
+     <script>
+       
+       var tablinks = document.getElementsByClassName("tab-links");
+       var tabcontents = document.getElementsByClassName("tab-contents");
+       function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+       }
+
+     </script>
+
+<!-- // ------------------for small screen---------- -->
+         <script>
+            
+            var sidemeu  = document.getElementById("sidemenu");
+
+            function openmenu(){
+                sidemeu.style.right = "0";
+            }
+            function closemenu(){
+                sidemeu.style.right = "-200px";
+            }
+            
+            </script>
+
+            <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzqULS9rSunB34jJMDeMT6AfqWnjoS_xVQfVdZFeBhaZiIMv5QmwkEk68-18D4RRiwFXQ/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response =>{
+        msg.innerHTML = "Messege sent successfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+
+   
+</body>
+</html>
